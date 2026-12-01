@@ -1,7 +1,7 @@
-epoch=1795538431
-built=2026-11-24 16:40:31 UTC
-size=1215137
-sha256=0e5208725a4315360e357f9794e13226d4de6ba962306bf5bd67052e51208346
-url=https://raw.githubusercontent.com/jzkanq/junwrt/34bffebe83f5d4e4c7aedaea722fd9c9939edbfd/install_webui_only.sh
-notes=Fixes VoLTE caller ID, adds a ringing popup and mobile call log controls, adds opt-in DNS History, defaults unsaved Connection Guard setups to WAN refresh, and verifies installed WebUI files.
-sig=R6T8v8jQ+B7foUWSYNGUNB5Z196EFy4efipYexIf4vVnL8/2s1opaZcTR5HFjsEbtDmahh0LYSUJGodpyd260Opks/ZSdkPsUMADzg1SzIH3Z8y5kyzs17JmfHkrKuktmqBPIMmbmGKjRMY9ht105M62vPnmheY9PSszcVUNVOH5oZ2t4/O8R/fRhkV/0ZNnOEC4X87PuMfb4672fxzglqrxy11owZglyWo7/WE5KZ4yWiDfw2XZIUVCSFUyQZ0j6+5XZfcTCnHsjrak/JLzREdyRw3STLNqpNbORV02Pj5tSu450dcKFAX2wGwo71G9prS+z57+L/T1RvwTZ6+yIX8kBHR4l99x/1U5aVi9X1k0ngx3U5X/liNDoqlQ7Ic+Vr2TPh72SkcAPVYXP/8rbxmCZ6ErnkSheEffnJwkZxMow1tczyJWpR0AO33lbAsmj8SDTxFcbwmyrJYBS7rgsljiXQD0CVWKOG7rzJqC9J2Qn6vG/zMU2oDNMrkGZFMi
+epoch=1796130536
+built=2026-12-01 13:08:56 UTC
+size=1390986
+sha256=f3abce774c3aa96142289e8ae139f928e823987ffed0e30ef310bf2fd9871637
+url=https://raw.githubusercontent.com/jzkanq/junwrt/f05abadf9ab4b8aaf0b53d1f66656fa588005286/install_webui_only.sh
+notes=Adds Cellular SQM beta (disabled by default, optional 100 Mbps download cap), a Memory page, Alpha Glass, Outline and Material designs, Gateway Overview and Connection Guard refinements, and a Tailscale sign-in fix.
+sig=oAU8wQPokmPuKs0I8i0BUgfZDwbto5iiasq7/ePUofohQ94TD5IwUhx8KM0G2TJvahE/pJOBHsKb0mCYDdhWv2alqoxd35ShJonvm2eqSMD0kUzOTF6j82Qq7wuH9L5w1NpIE9Tow+sA1d/9X+r3gztuEhxXaF75w7Wn77PJY2ncJdGNxFx3nZk+c0MwFaJ3GHVGEaC6YfA4jbShv8zCjMRBax5+t+uI7AnbqNkcQ5GWYrYdrdqFE2R+/Nc/aSbu0EXecwa06gFlVGe0cfNxar62msyk2cZUCBy4sRmhwPDWfH+r+woMq7ZbZOx8DKYrM+Nf6Pk9o3/LS6opuymipaV7+MHPwn/EAtGWgUoxfxaLHPaagO9MX/L7gbiCNlrtts+mcpqTHX6PpwoC9fNiXDV5ZglDtjB2zKLQb65TgmLyEPoFKKkp6A6STez48MUJu5gjQ50jiZAyKbqg/JbnZlxvNbz6idrWEeNAyoPGiO5UiP9PUfJTkSb/u+sZzhUu

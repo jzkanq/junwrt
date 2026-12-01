@@ -1,7 +1,7 @@
-epoch=1796130536
-built=2026-12-01 13:08:56 UTC
-size=1390986
-sha256=f3abce774c3aa96142289e8ae139f928e823987ffed0e30ef310bf2fd9871637
-url=https://raw.githubusercontent.com/jzkanq/junwrt/f05abadf9ab4b8aaf0b53d1f66656fa588005286/install_webui_only.sh
-notes=Adds Cellular SQM beta (disabled by default, optional 100 Mbps download cap), a Memory page, Alpha Glass, Outline and Material designs, Gateway Overview and Connection Guard refinements, and a Tailscale sign-in fix.
-sig=oAU8wQPokmPuKs0I8i0BUgfZDwbto5iiasq7/ePUofohQ94TD5IwUhx8KM0G2TJvahE/pJOBHsKb0mCYDdhWv2alqoxd35ShJonvm2eqSMD0kUzOTF6j82Qq7wuH9L5w1NpIE9Tow+sA1d/9X+r3gztuEhxXaF75w7Wn77PJY2ncJdGNxFx3nZk+c0MwFaJ3GHVGEaC6YfA4jbShv8zCjMRBax5+t+uI7AnbqNkcQ5GWYrYdrdqFE2R+/Nc/aSbu0EXecwa06gFlVGe0cfNxar62msyk2cZUCBy4sRmhwPDWfH+r+woMq7ZbZOx8DKYrM+Nf6Pk9o3/LS6opuymipaV7+MHPwn/EAtGWgUoxfxaLHPaagO9MX/L7gbiCNlrtts+mcpqTHX6PpwoC9fNiXDV5ZglDtjB2zKLQb65TgmLyEPoFKKkp6A6STez48MUJu5gjQ50jiZAyKbqg/JbnZlxvNbz6idrWEeNAyoPGiO5UiP9PUfJTkSb/u+sZzhUu
+epoch=1796140491
+built=2026-12-01 15:54:51 UTC
+size=1391144
+sha256=5ed39b2eb77edd81168304f7d51696e34752be465ede44aadd9d1ad2cbf2b501
+url=https://raw.githubusercontent.com/jzkanq/junwrt/0b0a6105c03b4ac649638d6045fcb1cabb163763/install_webui_only.sh
+notes=Fixes fresh Cellular SQM beta setup. Includes the optional 100 Mbps download cap, Memory page, Alpha Glass, Outline and Material designs, Gateway and Connection Guard refinements, and the Tailscale sign-in fix.
+sig=bt2+Q21KgARaVB/DSk99j+ycOEU0IKrrCdsHN5U7VO2w/ZWKbsEjgOvOmz9HrtFn/PsKFnDbEBRva58BqERndpA1yFk/qvNMCRMv/v+lKtsu8CUoBaviJlqB/gKujt17yOHBUuA0hpQGyMm0g0GyGzmkCeVDI5NUj5DQXdbSxgyiF0R6B9+e8Z+OXRv7kMikKuyVoWTIbz9ZnvmvSmwLJiBo9GF5viQSsmeTcMgylVBDCROMAZgR1Lg73eeBXcyCAo+8ZZPC8QgE5Yq52UQgpwExUwq0JrA2q0bWWX4Xh6yu2uMr0RYI4BYRtHDT+02LIMKyjYw09tIdgfAuDd/KDBUZ7Zlamm2dcXKJcQyPbC3080loUVavvGVIvUqklnF+e6OzVSQaYdrR2cpCz8SoJ1m2yTCrhVxUgx8TBIO+6cfOAcgDVPVNbgc92xg4vKkPkyKk0q+Llh8/H/tZHnNl+nCnohF66AzGF6a6WjQRYkxUrWH2YPTDgVcBn/cAkLA0
